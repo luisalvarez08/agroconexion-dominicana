@@ -15,6 +15,16 @@ def _build_database_url() -> str:
     if direct_url:
         return direct_url
 
+    # Railway (plugin Postgres) y Supabase exponen estas variables.
+    for env_var in ("POSTGRES_URL", "PGDATABASE_URL", "POSTGRESQL_URL"):
+        value = os.getenv(env_var)
+        if value:
+            if value.startswith("postgres://"):
+                value = value.replace("postgres://", "postgresql+psycopg://", 1)
+            elif value.startswith("postgresql://"):
+                value = value.replace("postgresql://", "postgresql+psycopg://", 1)
+            return value
+
     sql_host = os.getenv("SQL_HOST")
     sql_user = os.getenv("SQL_USER")
     sql_password = os.getenv("SQL_PASSWORD")

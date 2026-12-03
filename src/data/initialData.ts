@@ -6,42 +6,42 @@ import {
   UserProfile,
 } from '../types';
 
-export const HERO_IMAGE = '/src/assets/images/hero_dominican_harvest_1795139744611.jpg';
+export const HERO_IMAGE = '/img/hero_dominican_harvest_1795139744611.jpg';
 
 export const PHOTO_PRESETS: {label: string; url: string; category: HarvestLot['category']}[] = [
   {
     label: 'Plátanos Verdes',
-    url: '/src/assets/images/product_platanos_barahona_1795139746024.jpg',
+    url: '/img/product_platanos_barahona_1795139746024.jpg',
     category: 'platanos',
   },
   {
     label: 'Aguacates Criollos',
-    url: '/src/assets/images/product_aguacate_criollo_1795139745920.jpg',
+    url: '/img/product_aguacate_criollo_1795139745920.jpg',
     category: 'frutas',
   },
   {
     label: 'Vegetales de Altura',
-    url: '/src/assets/images/product_vegetales_constanza_1795139747993.jpg',
+    url: '/img/product_vegetales_constanza_1795139747993.jpg',
     category: 'vegetales',
   },
   {
     label: 'Arroz Selecto',
-    url: '/src/assets/images/product_arroz_la_vega_1795139746854.jpg',
+    url: '/img/product_arroz_la_vega_1795139746854.jpg',
     category: 'granos',
   },
   {
     label: 'Café de Altura',
-    url: '/src/assets/images/product_cafe_jarabacoa_1795139745518.jpg',
+    url: '/img/product_cafe_jarabacoa_1795139745518.jpg',
     category: 'cafe_cacao',
   },
   {
     label: 'Cacao Orgánico',
-    url: '/src/assets/images/product_cacao_duarte_1795139746472.jpg',
+    url: '/img/product_cacao_duarte_1795139746472.jpg',
     category: 'cafe_cacao',
   },
   {
     label: 'Mango y Chinola',
-    url: '/src/assets/images/product_chinola_mango_1795139746776.jpg',
+    url: '/img/product_chinola_mango_1795139746776.jpg',
     category: 'frutas',
   },
 ];
@@ -109,7 +109,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: 'Primera Selección Exportación',
     description:
       'Plátano verde de tamaño uniforme, corte limpio al amanecer, libre de sigatoka negra y empacado en huacales ventilados para transporte directo a Santo Domingo o Santiago.',
-    imageUrl: '/src/assets/images/product_platanos_barahona_1795139746024.jpg',
+    imageUrl: '/img/product_platanos_barahona_1795139746024.jpg',
     truckOption: 'ambos',
     freightMode: 'por_km',
     freightRatePerKmRD: 55,
@@ -132,7 +132,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: 'Calibre 16-18 · Piel Limpia',
     description:
       'Aguacates maduración firme con excelente contenido graso, seleccionados a mano en finca de altura media. Listos para mercado mayorista y cadenas de supermercados.',
-    imageUrl: '/src/assets/images/product_aguacate_criollo_1795139745920.jpg',
+    imageUrl: '/img/product_aguacate_criollo_1795139745920.jpg',
     truckOption: 'ambos',
     freightMode: 'negociable',
     freightRatePerKmRD: 50,
@@ -155,7 +155,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: 'Grado A · Cadena Fría',
     description:
       'Lote combinado o por rubro de zanahoria lavada, ají morrón rojo y repollo verde de invernadero de montaña a 1,200 msnm. Frescura garantizada.',
-    imageUrl: '/src/assets/images/product_vegetales_constanza_1795139747993.jpg',
+    imageUrl: '/img/product_vegetales_constanza_1795139747993.jpg',
     truckOption: 'incluido_flete',
     freightMode: 'por_km',
     freightRatePerKmRD: 60,
@@ -178,7 +178,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: '96% Grano Entero · Extra',
     description:
       'Arroz blanco premium cultivado en el valle de La Vega, bajo porcentaje de grano partido, empacado en sacos tejidos de 100 libras listos para almacén.',
-    imageUrl: '/src/assets/images/product_arroz_la_vega_1795139746854.jpg',
+    imageUrl: '/img/product_arroz_la_vega_1795139746854.jpg',
     truckOption: 'solo_comprador',
     freightMode: 'negociable',
     freightRatePerKmRD: 50,
@@ -201,7 +201,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: '84.5 pts · Lavado Natural',
     description:
       'Café tostado medio o en pergamino oro de fincas bajo sombra en Jarabacoa. Notas a cacao oscuro y panela. Disponible para tostadores y comercios.',
-    imageUrl: '/src/assets/images/product_cafe_jarabacoa_1795139745518.jpg',
+    imageUrl: '/img/product_cafe_jarabacoa_1795139745518.jpg',
     isMine: true,
     truckOption: 'incluido_flete',
     freightMode: 'incluido',
@@ -225,7 +225,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: 'Certificado Orgánico · 7% Humedad',
     description:
       'Grano de cacao fermentado en cajas de madera y secado al sol en túneles solares. Ideal para chocolatería artesanal y exportación.',
-    imageUrl: '/src/assets/images/product_cacao_duarte_1795139746472.jpg',
+    imageUrl: '/img/product_cacao_duarte_1795139746472.jpg',
     truckOption: 'ambos',
     freightMode: 'por_km',
     freightRatePerKmRD: 50,
@@ -248,7 +248,7 @@ export const INITIAL_LOTS: HarvestLot[] = [
     qualityGrade: 'Brix 16° · Fruta Sana',
     description:
       'Mangos mingolo y banilejo combinados o por caja individual junto a chinola amarilla aromática de alto rendimiento en pulpa.',
-    imageUrl: '/src/assets/images/product_chinola_mango_1795139746776.jpg',
+    imageUrl: '/img/product_chinola_mango_1795139746776.jpg',
     isMine: true,
     truckOption: 'ambos',
     freightMode: 'negociable',
@@ -277,7 +277,7 @@ export const INITIAL_ORDERS: Order[] = [
         unit: 'Racimo (50 uds)',
         unitPriceRD: 1450,
         quantity: 12,
-        imageUrl: '/src/assets/images/product_platanos_barahona_1795139746024.jpg',
+        imageUrl: '/img/product_platanos_barahona_1795139746024.jpg',
       },
       {
         lotId: 'lot-vegetales-constanza',
@@ -287,7 +287,7 @@ export const INITIAL_ORDERS: Order[] = [
         unit: 'Huacal (60 lb)',
         unitPriceRD: 1680,
         quantity: 4,
-        imageUrl: '/src/assets/images/product_vegetales_constanza_1795139747993.jpg',
+        imageUrl: '/img/product_vegetales_constanza_1795139747993.jpg',
       },
     ],
     totalRD: 32620,
@@ -323,7 +323,7 @@ export const INITIAL_ORDERS: Order[] = [
         unit: 'Caja (40 lb)',
         unitPriceRD: 1320,
         quantity: 10,
-        imageUrl: '/src/assets/images/product_chinola_mango_1795139746776.jpg',
+        imageUrl: '/img/product_chinola_mango_1795139746776.jpg',
       },
     ],
     totalRD: 16125,
@@ -346,7 +346,7 @@ export const INITIAL_ORDERS: Order[] = [
         unit: 'Saco (100 lb)',
         unitPriceRD: 3150,
         quantity: 10,
-        imageUrl: '/src/assets/images/product_arroz_la_vega_1795139746854.jpg',
+        imageUrl: '/img/product_arroz_la_vega_1795139746854.jpg',
       },
     ],
     totalRD: 31500,
@@ -368,7 +368,7 @@ export const INITIAL_ORDERS: Order[] = [
         unit: 'Quintal (100 lb)',
         unitPriceRD: 11800,
         quantity: 3,
-        imageUrl: '/src/assets/images/product_cafe_jarabacoa_1795139745518.jpg',
+        imageUrl: '/img/product_cafe_jarabacoa_1795139745518.jpg',
       },
       {
         lotId: 'lot-mango-chinola-bani',
@@ -378,7 +378,7 @@ export const INITIAL_ORDERS: Order[] = [
         unit: 'Caja (40 lb)',
         unitPriceRD: 1320,
         quantity: 18,
-        imageUrl: '/src/assets/images/product_chinola_mango_1795139746776.jpg',
+        imageUrl: '/img/product_chinola_mango_1795139746776.jpg',
       },
     ],
     totalRD: 59160,
@@ -390,7 +390,7 @@ export const INITIAL_THREADS: NegotiationThread[] = [
     id: 'thread-1',
     lotId: 'lot-platanos-barahona',
     lotName: 'Plátano Barahonero FHIA-21',
-    lotImageUrl: '/src/assets/images/product_platanos_barahona_1795139746024.jpg',
+    lotImageUrl: '/img/product_platanos_barahona_1795139746024.jpg',
     listPriceRD: 1450,
     unit: 'Racimo (50 uds)',
     producerName: 'Ramón Féliz Cuevas',
@@ -428,7 +428,7 @@ export const INITIAL_THREADS: NegotiationThread[] = [
     id: 'thread-2',
     lotId: 'lot-aguacate-criollo',
     lotName: 'Aguacate Semil 34 Criollo',
-    lotImageUrl: '/src/assets/images/product_aguacate_criollo_1795139745920.jpg',
+    lotImageUrl: '/img/product_aguacate_criollo_1795139745920.jpg',
     listPriceRD: 2150,
     unit: 'Caja (45 lb)',
     producerName: 'María Altagracia Méndez',

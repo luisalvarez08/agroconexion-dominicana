@@ -13,6 +13,12 @@ class Base(DeclarativeBase):
 def _create_engine():
     settings = get_settings()
     url = settings.database_url
+    # Railway/Supabase/Neon pasan URLs tipo postgres:// que SQLAlchemy
+    # no acepta: normaliza a postgresql+psycopg://.
+    if url.startswith("postgres://"):
+        url = url.replace("postgres://", "postgresql+psycopg://", 1)
+    elif url.startswith("postgresql://"):
+        url = url.replace("postgresql://", "postgresql+psycopg://", 1)
     connect_args = {}
     engine_kwargs = {"pool_pre_ping": True}
 

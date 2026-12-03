@@ -79,7 +79,7 @@ def test_register_login_and_rbac(client: TestClient):
             "unit": "Quintal",
             "availableQty": 20,
             "minOrderQty": 2,
-            "imageUrl": "/src/assets/images/product_platanos_barahona_1795139746024.jpg",
+            "imageUrl": "/img/product_platanos_barahona_1795139746024.jpg",
         },
     )
     assert forbidden.status_code == 403
@@ -111,7 +111,7 @@ def test_producer_publish_and_multiproducer_checkout_with_incident(client: TestC
             "unit": "Saco (100 lb)",
             "availableQty": 40,
             "minOrderQty": 2,
-            "imageUrl": "/src/assets/images/product_platanos_barahona_1795139746024.jpg",
+            "imageUrl": "/img/product_platanos_barahona_1795139746024.jpg",
             "truckOption": "ambos",
             "freightMode": "por_km",
             "freightRatePerKmRD": 50,
@@ -214,7 +214,7 @@ def test_stage_transitions_are_role_restricted(client: TestClient):
             "unit": "Quintal",
             "availableQty": 10,
             "minOrderQty": 1,
-            "imageUrl": "/src/assets/images/product_platanos_barahona_1795139746024.jpg",
+            "imageUrl": "/img/product_platanos_barahona_1795139746024.jpg",
         },
     ).json()
     order = client.post(

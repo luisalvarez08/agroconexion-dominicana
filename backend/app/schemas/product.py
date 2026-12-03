@@ -19,7 +19,7 @@ def validate_safe_image_url(value: str) -> str:
         lower.startswith("https://")
         or lower.startswith("http://")
         or lower.startswith("/assets/")
-        or lower.startswith("/src/assets/")
+        or lower.startswith("/img/")
         or lower.startswith("data:image/")
     ):
         raise ValueError("La URL de imagen debe usar https:// o una ruta local válida.")
