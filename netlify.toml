@@ -5,6 +5,26 @@
 [build.environment]
   NODE_VERSION = "20"
 
+# Proxy inverso: el frontend llama a rutas relativas (/api/v1, /media),
+# Netlify las reenvía al backend FastAPI en Render.
+[[redirects]]
+  from = "/api/*"
+  to = "https://demanoenmano-api.onrender.com/api/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/media/*"
+  to = "https://demanoenmano-api.onrender.com/media/:splat"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/health"
+  to = "https://demanoenmano-api.onrender.com/health"
+  status = 200
+  force = true
+
 # SPA rewrite: todas las rutas de React Router caen en index.html
 [[redirects]]
   from = "/*"
