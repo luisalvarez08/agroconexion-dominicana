@@ -1,0 +1,6 @@
+{
+  "name": "AgroConexión Dominicana",
+  "description": "Mercado agrícola directo entre productores rurales, cooperativas y comerciantes de República Dominicana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,27 @@
+{
+	"appId": "do.demanoenmano.app",
+	"appName": "De Mano en Mano",
+	"webDir": "dist",
+	"server": {
+		"androidScheme": "https",
+		"iosScheme": "capacitor"
+	},
+	"plugins": {
+		"SplashScreen": {
+			"launchShowDuration": 1500,
+			"backgroundColor": "#1B3A6B",
+			"showSpinner": false,
+			"androidScaleType": "CENTER_CROP"
+		},
+		"StatusBar": {
+			"backgroundColor": "#1B3A6B",
+			"style": "DARK",
+			"overlaysWebView": false
+		}
+	},
+	"packageClassList": [
+		"CAPNetworkPlugin",
+		"SplashScreenPlugin",
+		"StatusBarPlugin"
+	]
+}

@@ -1,0 +1,6 @@
+{
+  "summary": "Diagnóstico completo de la arquitectura actual de De Mano en Mano (frontend React/Vite/Tailwind, estado de persistencia y ausencia de PostgreSQL/FastAPI/PWA/Capacitor) junto con el plan de migración por etapas hacia la plataforma multiplataforma.",
+  "updatedAt": "2026-12-01T02:12:21.552648955Z",
+  "requestFeedback": true,
+  "userFacing": true
+}
